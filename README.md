@@ -141,7 +141,7 @@ the other effects. `wordmark` is the only visible hero-artwork switch; legacy
 
 ## Compatibility & boundaries
 
-Built for DSH `0.3.0-rc.3` (modified as 0.4.1). Like the upstream plugin, it uses documented slots
+Built for DSH `0.3.0-rc.3` (modified as 0.4.2). Like the upstream plugin, it uses documented slots
 (`conversation.hero.frame`, `shell.overlay`, `sidebar.footer.action`,
 `plugins.bundle.config`), the Theme token override API, and visual overrides
 that ride stable `data-*` markers plus some CSS-module class-name fragments.

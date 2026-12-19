@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.4.2
+
+- Marketplace/publishing metadata only; no runtime or visual changes.
+- Removed `private: true` so the package can be published to npm when ready.
+- Added repository, homepage, issues and keywords; included the Chinese
+  install note in the published file set.
+
 ## 0.4.1
 
 - Give the first 320 ms of a real send to DSH's message commit and the

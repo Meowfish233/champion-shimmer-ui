@@ -1,11 +1,27 @@
 {
   "name": "champion-shimmer-ui",
-  "version": "0.4.1",
-  "private": true,
+  "version": "0.4.2",
   "type": "module",
   "description": "Champion Shimmer UI — a low-glare gold-and-whale-blue dot-matrix shimmer across DeepSeek Harness, built as a local fork of DeepClear UI.",
   "license": "MIT",
-  "author": "Local fork of DeepClear UI by kunnnn",
+  "author": "Meowfish233 (local fork of DeepClear UI by kunnnn)",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Meowfish233/champion-shimmer-ui.git"
+  },
+  "homepage": "https://github.com/Meowfish233/champion-shimmer-ui#readme",
+  "bugs": {
+    "url": "https://github.com/Meowfish233/champion-shimmer-ui/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "dsh",
+    "deepseek-harness",
+    "theme",
+    "appearance",
+    "dot-matrix",
+    "webgl2"
+  ],
   "exports": {
     ".": "./index.js",
     "./client": "./client.js",
@@ -20,6 +36,7 @@
     "icon.svg",
     "README.md",
     "CHANGELOG.md",
+    "安装说明.txt",
     "LICENSE",
     "NOTICE.md"
   ],
